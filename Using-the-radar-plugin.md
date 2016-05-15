@@ -23,8 +23,8 @@ My current thinking is that:
 
 Additionally I found that the radar-only windows which have been made dockable (can be merged with the chart display in one window) are sometimes hard to 'dock' and 'undock', especially when used with a tablet. Maybe we should have a 'layout' button that allows you to choose between three layouts:
 
-# No radar windows, overlay only.
-# Radar window(s), docked on right above each other or side by side depending on the layout of the OpenCPN window.
-# Radar window(s) visible, floating.
+1. No radar windows, overlay only.
+1. Radar window(s), docked on right above each other or side by side depending on the layout of the OpenCPN window.
+1. Radar window(s) visible, floating.
 
 This would also be a good place to choose whether to use radar A and/or B.
