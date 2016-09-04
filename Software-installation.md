@@ -4,6 +4,8 @@ The plugin requires the following software requirements:
 
 * OpenCPN 4.2 or higher installed. Generally the latest production release is recommended, at the time of writing this is OpenCPN 4.4.
 * Firewall disabled or with exceptions enabled for opencpn.exe.
+* OpenGL mode enabled in OpenCPN. The frequent screen updates produced by a radar make traditional window calls impractical.
+
 
 ## Multicast
 
@@ -22,14 +24,26 @@ Download the latest production version and run the installation package.
 ## Enabling the plugin
 
 * Start OpenCPN
-* Go to Options > Plugins > BR24radar_pi. Click **Enable**.
+* Go to Options > Plugins > BR24radar. Click **Enable**.
 * Close the options dialog.
 
 You now have a new icon in the toolbar. If the radar has not been detected yet it will show as:
 
-![Radar not detected](https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_not_detected.png)
+<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_not_detected.png" width="64" alt="Radar not detected">
 
 and if the radar has been detected it will show:
 
-![Radar standby](https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_standby.png)
+<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_standby.png" width="64" alt="Radar standby">
 
+There is also an information window that shows whether the scanner has been detected, and whether there is a valid heading input:
+
+<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_info.png" width="336" alt="Radar Info">
+
+If a condition is not satisfied this dialog will open automatically. You can also open it using the control menu (see next page.)
+
+As you can see the Info dialog shows whether you have OpenGL mode enabled.
+It also shows whether radar presence has been detected, and its IP address. Until it has it will cycle through all Ethernet cards at the rate of one card every two seconds. In the image above the scanner has not been seen yet and it is listening on the card with IP address 10.0.67.166.
+
+For _North Up_ display and radar overlay you must have a heading sensor attached, either via the RI10/11 (preferred) or via NMEA0183 input to OpenCPN directly. If you use a magnetic sensor the variation is also required, but that is easy to do by enabling the WMM plugin.
+
+For radar overlay you must have a boat position via GNSS input to OpenCPN. The most common is a GPS sensor sending NMEA0183 data.
