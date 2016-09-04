@@ -49,4 +49,9 @@ When the radar is not transmitting the menu looks like this:
 |Standby/Transmit|Standby, Transmit|Toggle radar transmit state|
 |Show/hide window|Show window(s), Hide window(s), Show other window|Show or hide the PPI windows|
 |Overlay|Off, On, Radar A, Radar B|Toggles radar overlay over chart|
-|
+|Timed Transmit|Off, <x> mins|Chooses time that radar is in standby and then automatically transmits again|
+|Info| | Show information dialog|
+
+## TODO - Full main menu when transmitting
+
+## TODO -- all other menus
