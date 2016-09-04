@@ -47,11 +47,28 @@ We recommend always using a 100 Mbit switch in this setup to provide some electr
 
 ## Choosing an Ethernet switch
 
-If you are going to use a switch you may as well use a Gigabit switch. The scanner only uses +- 10-12 Mbit of data and has a 100 Mbit interface, but a Gigabit switch will use slightly less power than a 100 MBit switch. You should probably also use one that has a 12V input which can be powered directly from the 12V house battery (or a DC/DC converter if you have a 24 V house battery bank.)
+If you are going to use a switch you may as well use a Gigabit switch. The scanner has a 100 Mbit interface, but a Gigabit switch will use slightly less power than a 100 MBit switch. You should probably also use one that has a 12V input which can be powered directly from the 12V house battery (or a DC/DC converter if you have a 24 V house battery bank.)
 
 The author uses a 5 port Netgear GS105 which according to Netgear:
 _Both GS105 and GS108 support the latest Energy E cient Ethernet (IEEE 802.3az) standard, which reduces energy consumption when there is light traffic on an active port or when there is no link or no activity detected. It can further save energy when a short cable (<100m) is used. Energy savings lead directly to cost savings in operation._
 
 Note: make sure you get the _metal cased_ GS105/GS108 that uses 12 V input. There are now also other models with a plastic case that have a 5 V input, which requires an extra DC/DC converter.
 
+## WiFi
+
+The _multicast_ transmission system used by the scanner means that transmission over WiFi must happen at the lowest rate that any device connected to the WiFi network is capable of. For 802.11b and g this rate is 1 Mbit/s. Since the radar data is ~ 1 Mbit/s as well this means it _does not work well at all_.
+
+The solution is to either:
+* Modify the base rate to be higher. This reduces the maximum range of your WiFi network for all devices.
+* Get a faster WiFi network, for example 802.11a or 802.1ac (5 GHz). This has a much faster base rate (6 Mbit/s).
+
+Unfortunately, most WiFi routers do not allow you to change the base rate. If yours is Linux based and uses `hostapd` you can edit the following section in `hostapd.conf`. The example disables basic rates 10 and 20 (= 1 and 2 Mbit/s):
+
+    # Basic rate set configuration
+    # List of rates (in 100 kbps) that are included in the basic rate set.
+    # If this item is not included, usually reasonable default set is used.
+    #basic_rates=10 20
+    #basic_rates=10 20 55 110
+    basic_rates=55 110
+    #basic_rates=60 120 240 
 
