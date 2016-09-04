@@ -42,4 +42,4 @@ The control menu only shows those options which are functional for the particula
 
 When the radar is not transmitting the menu looks like this:
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_menu_standby.png" width="332" alt="Radar menu (standby)">
+<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_menu_standby.png" width="166" alt="Radar menu (standby)">
