@@ -43,3 +43,10 @@ The control menu only shows those options which are functional for the particula
 When the radar is not transmitting the menu looks like this:
 
 <img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_menu_standby.png" width="166" alt="Radar menu (standby)">
+
+|Button|Possible values|Purpose|
+|------|---------------|-------|
+|Standby/Transmit|Standby, Transmit|Toggle radar transmit state|
+|Show/hide window|Show window(s), Hide window(s), Show other window|Show or hide the PPI windows|
+|Overlay|Off, On, Radar A, Radar B|Toggles radar overlay over chart|
+|
