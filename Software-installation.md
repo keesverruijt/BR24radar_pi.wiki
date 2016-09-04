@@ -25,5 +25,11 @@ Download the latest production version and run the installation package.
 * Go to Options > Plugins > BR24radar_pi. Click **Enable**.
 * Close the options dialog.
 
-You now have a new icon in the toolbar. If the radar cannot be found it will show as:
+You now have a new icon in the toolbar. If the radar has not been detected yet it will show as:
+
+![Radar not detected](https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_not_detected.png)
+
+and if the radar has been detected it will show:
+
+![Radar standby](https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_standby.png)
 
