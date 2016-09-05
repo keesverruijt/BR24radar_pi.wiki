@@ -18,10 +18,15 @@ Hiding all radar windows and overlay is useful if you are sailing into a highly 
 
 There are also two entries in the control menu for the radar plugin. The context menu is usually accessed by clicking the right mouse button on the chart window.
 
+<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_context_menu.png" width="171" alt="Radar context menu">
+
 These are:
 
-* Hide/show radar windows.
-* Show control menu(s). Shows the menus of all visible radars and overlay.
+* Hide radar
+* Show radar
+* Radar control...
+
+Hide or Show radar should be self-explanatory. If chart overlay is enabled the *Radar control...* button will show the control menu for that radar only. If chart overlay is disabled it will show the control menu(s) for one or two radars.
 
 # The PPI window(s)
 
