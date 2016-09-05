@@ -17,9 +17,8 @@ A disadvantage is that it can be hard to setup a firewall rule as you don't just
 
 Download the latest production version and run the installation package. 
 
-* Microsoft Windows: ...
-* macOS: ...
-* Ubuntu/Debian: ...
+* Microsoft Windows and macOS releases are available from the [release page on this site](https://github.com/canboat/BR24radar_pi/releases).
+* Linux (apt): see the [standard instructions](http://opencpn.org/ocpn/download) for installing OpenCPN on Linux. The plugin package name is `opencpn-plugin-br24radar`.
 
 ## Enabling the plugin
 
