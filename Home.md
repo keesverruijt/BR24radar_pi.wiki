@@ -1,4 +1,4 @@
-BR24radar_pi is a plugin for [OpenCPN](http://www.opencpn.org) that allows full integration of Navico broadband radars. It supports all broadband radomes -- BR24, 3G and 4G. It will probably also support the new Halo models, but this has not been tested.
+BR24radar_pi is a plugin for [OpenCPN](http://www.opencpn.org) that allows full integration of Navico broadband radars. It supports all broadband radomes -- BR24, 3G and 4G. It does not support the new Halo models yet, but it may in the near future.
 
 The plugin can be operated as the only control station for your scanner, as it allows access to all setup operations such as antenna direction correction and antenna height, as well as cooperate in a multi-station setup -- whether multiple OpenCPN installations or one or more Navico MFDs/plotters. In fact using a mixed setup is what 2 out of 3 developers use, and recommend (our laptops and tablets don't work nearly as well outside as the dedicated plotters.)
 
