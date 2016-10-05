@@ -62,7 +62,9 @@ The solution is to either:
 * Modify the base rate to be higher. This reduces the maximum range of your WiFi network for all devices.
 * Get a faster WiFi network, for example 802.11a or 802.1ac (5 GHz). This has a much faster base rate (6 Mbit/s).
 
-Unfortunately, most WiFi routers do not allow you to change the base rate. If yours is Linux based and uses `hostapd` you can edit the following section in `hostapd.conf`. The example disables basic rates 10 and 20 (= 1 and 2 Mbit/s):
+Unfortunately, most WiFi routers do not allow you to change the base rate. 
+
+If yours is Linux based and uses `hostapd` you can try the following procedure. Edit the following section in `hostapd.conf`. The example *should* disable basic rates 10 and 20 (= 1 and 2 Mbit/s):
 
     # Basic rate set configuration
     # List of rates (in 100 kbps) that are included in the basic rate set.
@@ -72,3 +74,4 @@ Unfortunately, most WiFi routers do not allow you to change the base rate. If yo
     basic_rates=55 110
     #basic_rates=60 120 240 
 
+The author has had no success with trying the above as the `hostapd` he is using seems to ignore these instructions, and has resorted to using a 5 GHz network instead.
