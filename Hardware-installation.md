@@ -28,7 +28,7 @@ So for the most common case where you have a single MFD connected to a radar sca
 * Insert these into a switch.
 * Connect the computer to the switch as well.
 
-## Installation with only a scanner.
+## Installation with only a scanner
 
 If your scanner came with a RI10:
 * Cut the supplied Navico ethernet cable in half.
