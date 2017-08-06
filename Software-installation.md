@@ -1,11 +1,12 @@
 # Requirements
 
-The plugin requires the following software requirements:
+The v2.1 plugin requires the following software requirements:
 
 * OpenCPN 4.2 or higher installed. Generally the latest production release is recommended, at the time of writing this is OpenCPN 4.4.
 * Firewall disabled or with exceptions enabled for opencpn.exe.
 * OpenGL mode enabled in OpenCPN. The frequent screen updates produced by a radar make traditional window calls impractical.
 
+V3.0 with ARPA/MARPA will require API v1.14, e.g. OpenCPN 4.5 or higher.
 
 ## Network setup
 
