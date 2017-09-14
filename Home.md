@@ -4,6 +4,7 @@ The plugin can be operated as the only control station for your scanner, as it a
 
 With the 4G model it supports dual range ("two radar") mode, where both radars can be operated individually (transmit state, gain & other settings, guard zones, etc.) Compared to the plotters the only functionality missing is MARPA but it has better _target trails_ support than the plotters and comparable _guard zone_ support. It supports two guard zones per radar as well as two _Electronic Bearing Lines_ (EBL) and Variable Range Markers (VRM) per radar.
 
+1. [[Requirements]]
 1. [[Hardware installation]]
 1. [[Software installation]]
 1. [[Basic operation]]
